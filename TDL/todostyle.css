@@ -1,0 +1,111 @@
+body{
+    font-family: cursive;
+    background-color: #6ed0f3;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 400px;
+    margin-top: 50px;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 200px rgb(8, 16, 159);
+
+}
+.input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+h2{
+    text-align: center;
+    color: #0b3d91;
+    margin-top: -10px;
+}
+#task-input{
+    width: 400px;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #0b3d91;
+    padding-left: 10px;
+    font-family: cursive;
+    font-size: 17px;
+}
+#add{
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid #0b3d91;
+    background-color: #0b3d91;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    font-family: cursive;
+    transition: 0.3s;
+}
+
+#add:hover{
+    background-color: rgb(130, 223, 214);
+    color: #0b3d91;
+    transform: scale(1.05);
+}
+ul{
+    list-style-type: none;
+    padding-left: 0px;
+}
+ul li{
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    position: relative;
+}
+
+ul li::before{
+    content: '';
+    position: absolute;
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-image: url(./unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+}
+
+.delete-btn{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 100px;
+    height: 40px;
+    font-size: 18px;
+    color: white;
+    background-color: #ff4d4d;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: cursive;
+}
+.delete-btn:hover{
+    background-color: #ff1a1a;
+    transform: scale(1.05);
+}
+
+ul li.checked{
+    text-decoration: line-through;
+    color: #555;
+}
+
+ul li.checked::before{
+    background-image: url("./checked.png");
+}
