@@ -70,6 +70,17 @@ Make sure `todostyle.css` and `todojs.js` stay in the same directory as `ToDoApp
 
 ---
 
+## 🖥️ Running in VS Code
+
+1. Open the project folder in VS Code (**File → Open Folder**), making sure all related files (`ToDoApp.html`, `todostyle.css`, `todojs.js`) stay together.
+2. Install the **Live Server** extension (search for it by *Ritwick Dey* in the Extensions panel).
+3. Right-click `todo.html` or `ToDoApp.html` in the file explorer and choose **"Open with Live Server"**.
+4. It'll open automatically in your browser at an address like `http://127.0.0.1:5500/todo.html`, and auto-refresh on every save.
+
+> Alternatively, you can just double-click the `.html` file to open it directly in a browser — `localStorage` still works fine that way for this app.
+
+---
+
 ## 🧠 What This Project Practices
 
 - DOM manipulation: creating, appending, and removing elements dynamically
